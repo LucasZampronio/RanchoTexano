@@ -4,21 +4,22 @@
       "token": null,
       "iniciado": true,
       "completo": true,
-      "paginas": 41
+      "paginas": 41,
+      "enr_token": "CjEIARIpCgoAP72GIpCu7i__EhBXeC9oEzlUMy6JoowAAAAAGgn92gUCYikK7uIYACIA"
     },
     "ipiranga": {
-      "token": "CjEIARIpCgoAP72GAhDlkZ__EhCkuQ9_cQvcwHd_pOYAAAAAGgn92YACYCEOWRkYACIA",
+      "token": null,
       "iniciado": true,
-      "completo": false,
-      "paginas": 44
+      "completo": true,
+      "paginas": 49
     },
     "novo-hamburgo": {
-      "token": "CjEIARIpCgoAP72GKg3kzn__EhCiachNVfSRw8pYrvgAAAAAGgn92gACYqDeTOcYACIA",
+      "token": null,
       "iniciado": true,
-      "completo": false,
-      "paginas": 38
+      "completo": true,
+      "paginas": 44
     }
   },
-  "ultima_execucao": "2026-12-09T12:19:52-03:00",
-  "buscas_ultima_execucao": 4
+  "ultima_execucao": "2026-12-10T14:09:51-03:00",
+  "buscas_ultima_execucao": 23
 }
