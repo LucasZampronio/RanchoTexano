@@ -5,13 +5,14 @@
       "iniciado": true,
       "completo": true,
       "paginas": 41,
-      "enr_token": "CjEIARIpCgoAP72GIpCu7i__EhBXeC9oEzlUMy6JoowAAAAAGgn92gUCYikK7uIYACIA"
+      "enriquecido": true
     },
     "ipiranga": {
       "token": null,
       "iniciado": true,
       "completo": true,
-      "paginas": 49
+      "paginas": 49,
+      "enr_token": "CjEIARIpCgoAP72F5wZBz5__EhDSeC_ls146UEWXBzkAAAAAGgn9-wcCXnBkHPkYACIA"
     },
     "novo-hamburgo": {
       "token": null,
@@ -20,6 +21,6 @@
       "paginas": 44
     }
   },
-  "ultima_execucao": "2026-12-10T14:09:51-03:00",
+  "ultima_execucao": "2026-12-11T15:34:17-03:00",
   "buscas_ultima_execucao": 23
 }
