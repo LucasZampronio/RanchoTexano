@@ -19,9 +19,9 @@
       "iniciado": true,
       "completo": true,
       "paginas": 44,
-      "enr_token": "CjEIARIpCgoAP72F7Nk6xf__EhDg-K7PYupZQfiQxpsAAAAAGgn92UACXs2TrF8YACIA"
+      "enriquecido": true
     }
   },
-  "ultima_execucao": "2026-12-12T14:13:23-03:00",
-  "buscas_ultima_execucao": 23
+  "ultima_execucao": "2026-12-13T13:31:10-03:00",
+  "buscas_ultima_execucao": 7
 }
